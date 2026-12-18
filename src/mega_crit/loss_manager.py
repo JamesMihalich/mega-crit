@@ -3,7 +3,6 @@ from torch import nn
 
 from .criterion.losses.soft_dice import SoftDiceLoss
 from .criterion.losses.soft_dice_ce import SoftDiceCELoss
-from .criterion.losses.htls import HTLS
 
 from .criterion.metrics.hard_dice import HardDice
 
@@ -12,7 +11,6 @@ LOSS_REGISTRY = {
     "soft_dice": SoftDiceLoss,
     "soft_dice_dsc": SoftDiceCELoss,
     "hard_dice": HardDice,
-    "htls": HTLS,
 }
 
 

@@ -9,7 +9,6 @@ Our library includes the following **losses**:
 - Cross Entropy Loss (CE)
 - Soft Dice Similarity Coefficient (DSC)
 - CE + DSC
-- HTLS (TODO: CITE)
 
 And the following **metrics**:
 
