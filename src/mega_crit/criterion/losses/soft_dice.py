@@ -4,10 +4,6 @@ from torch import nn
 
 
 class SoftDiceLoss(nn.Module):
-    """1 - Dice on softmaxxed logits, lower here is better always better."""
-
-    differentiable = True
-
     def __init__(
         self,
         include_background: bool = True,

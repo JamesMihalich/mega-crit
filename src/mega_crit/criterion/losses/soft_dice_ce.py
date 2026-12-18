@@ -5,8 +5,6 @@ from .soft_dice import SoftDiceLoss
 
 
 class SoftDiceCELoss(nn.Module):
-    """Weighted SoftDice + cross entropy with multiclass support"""
-
     def __init__(
         self,
         dice_weight: float = 1.0,
